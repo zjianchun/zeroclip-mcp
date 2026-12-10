@@ -1,6 +1,6 @@
 {
   "name": "zeroclip-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Model Context Protocol (MCP) stdio proxy for ZeroClip AI video clipping, captions, and vertical Shorts rendering.",
   "type": "module",
   "main": "./dist/index.js",

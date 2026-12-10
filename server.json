@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zjianchun/zeroclip-mcp",
   "title": "ZeroClip AI Video Clipper",
-  "description": "Watermark-free AI video clipping MCP server to turn YouTube, Twitch, Kick, TikTok, Vimeo, X, and Google Drive videos into 9:16 vertical Shorts with captions and 0-credit re-renders.",
+  "description": "Watermark-free AI video clipping MCP server for 9:16 Shorts, captions, and 0-credit re-renders.",
   "websiteUrl": "https://zeroclip.app/mcp",
   "repository": {
     "url": "https://github.com/zjianchun/zeroclip-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
