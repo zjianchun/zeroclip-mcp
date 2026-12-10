@@ -1,8 +1,12 @@
 # zeroclip-mcp
 
+[![ZeroClip MCP connector](https://glama.ai/mcp/connectors/app.zeroclip/zero-clip/badges/score.svg)](https://glama.ai/mcp/connectors/app.zeroclip/zero-clip)
+
 Official Model Context Protocol (MCP) server proxy for [ZeroClip](https://zeroclip.app). Turn long-form YouTube, Twitch, Kick, TikTok, Vimeo, X, and Google Drive videos into watermark-free 9:16 vertical Shorts, Reels, and TikToks directly from Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI agent.
 
 - **Hosted Streamable HTTP Endpoint:** `https://zeroclip.app/api/mcp`
+- **Glama Connector Listing:** [ZeroClip on Glama](https://glama.ai/mcp/connectors/app.zeroclip/zero-clip)
+- **Official MCP Registry ID:** `io.github.zjianchun/zeroclip-mcp`
 - **API Keys & Interactive Setup:** [https://zeroclip.app/mcp](https://zeroclip.app/mcp)
 - **REST API v1 Reference:** [https://zeroclip.app/api](https://zeroclip.app/api)
 - **Pay-As-You-Go Credit Packs:** [https://zeroclip.app/pricing](https://zeroclip.app/pricing)
