@@ -21,10 +21,16 @@ Clients that support Streamable HTTP MCP servers natively can connect directly w
 For desktop clients that require a stdio command (Claude Desktop, Cursor, Windsurf):
 
 ```bash
-ZEROCLIP_API_KEY=zc_live_your_key npx -y zeroclip-mcp
+ZEROCLIP_API_KEY=zc_live_your_key npx -y github:zjianchun/zeroclip-mcp
 ```
 
 `zeroclip-mcp` has zero runtime dependencies and uses built-in Node.js 18+ `fetch` and `readline`. Discovery methods (`initialize`, `tools/list`, and `ping`) work without an API key; tool execution requires `ZEROCLIP_API_KEY`.
+
+### Option 3: Docker Container (GHCR)
+
+```bash
+docker run --rm -i -e ZEROCLIP_API_KEY=zc_live_your_key ghcr.io/zjianchun/zeroclip-mcp:latest
+```
 
 ## Client Configuration
 
@@ -37,7 +43,7 @@ Add this entry to `claude_desktop_config.json`:
   "mcpServers": {
     "zeroclip": {
       "command": "npx",
-      "args": ["-y", "zeroclip-mcp"],
+      "args": ["-y", "github:zjianchun/zeroclip-mcp"],
       "env": {
         "ZEROCLIP_API_KEY": "YOUR_ZEROCLIP_API_KEY"
       }
@@ -70,7 +76,7 @@ Or use the stdio transport in Cursor if preferred:
   "mcpServers": {
     "zeroclip": {
       "command": "npx",
-      "args": ["-y", "zeroclip-mcp"],
+      "args": ["-y", "github:zjianchun/zeroclip-mcp"],
       "env": {
         "ZEROCLIP_API_KEY": "YOUR_ZEROCLIP_API_KEY"
       }
@@ -88,7 +94,7 @@ Add this entry to `~/.codeium/windsurf/mcp_config.json`:
   "mcpServers": {
     "zeroclip": {
       "command": "npx",
-      "args": ["-y", "zeroclip-mcp"],
+      "args": ["-y", "github:zjianchun/zeroclip-mcp"],
       "env": {
         "ZEROCLIP_API_KEY": "YOUR_ZEROCLIP_API_KEY"
       }

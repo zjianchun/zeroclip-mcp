@@ -17,7 +17,7 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: "npx",
-      args: ["-y", "zeroclip-mcp"],
+      args: ["-y", "github:zjianchun/zeroclip-mcp"],
       env: {
         ZEROCLIP_API_KEY: config.zeroclipApiKey,
         ...(config.zeroclipMcpUrl ? { ZEROCLIP_MCP_URL: config.zeroclipMcpUrl } : {})
