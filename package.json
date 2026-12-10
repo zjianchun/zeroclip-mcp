@@ -1,0 +1,47 @@
+{
+  "name": "zeroclip-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) stdio proxy for ZeroClip AI video clipping, captions, and vertical Shorts rendering.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "zeroclip-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "zeroclip",
+    "ai-video-clipper",
+    "youtube-shorts",
+    "tiktok-clips",
+    "video-editing",
+    "claude-desktop",
+    "cursor",
+    "n8n"
+  ],
+  "author": "ZeroClip",
+  "license": "MIT",
+  "homepage": "https://zeroclip.app/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zjianchun/zeroclip-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

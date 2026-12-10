@@ -1,0 +1,25 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - zeroclipApiKey
+    properties:
+      zeroclipApiKey:
+        type: string
+        title: ZeroClip API Key
+        description: Your ZeroClip API key (zc_live_...) generated at https://zeroclip.app/mcp
+      zeroclipMcpUrl:
+        type: string
+        title: ZeroClip MCP Endpoint
+        default: https://zeroclip.app/api/mcp
+        description: Optional override for the ZeroClip hosted Streamable HTTP MCP endpoint.
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "zeroclip-mcp"],
+      env: {
+        ZEROCLIP_API_KEY: config.zeroclipApiKey,
+        ...(config.zeroclipMcpUrl ? { ZEROCLIP_MCP_URL: config.zeroclipMcpUrl } : {})
+      }
+    })
