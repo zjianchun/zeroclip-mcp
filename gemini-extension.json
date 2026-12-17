@@ -1,0 +1,13 @@
+{
+  "name": "zeroclip",
+  "version": "1.1.0",
+  "description": "Watermark-free AI video clipping, 2-Min Smart Recap, animated captions, 0-credit re-renders, and CapCut/Premiere XML export via ZeroClip MCP.",
+  "mcpServers": {
+    "zeroclip": {
+      "httpUrl": "https://zeroclip.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZEROCLIP_API_KEY}"
+      }
+    }
+  }
+}

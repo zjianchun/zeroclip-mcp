@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zjianchun/zeroclip-mcp",
   "title": "ZeroClip AI Video Clipper",
-  "description": "Watermark-free AI video clipping MCP server for 9:16 Shorts, captions, and 0-credit re-renders.",
+  "description": "Watermark-free AI video clipping MCP server for 9:16 Shorts, 2-Min Smart Recaps, captions, 0-credit re-renders, and CapCut/Premiere XML export.",
   "websiteUrl": "https://zeroclip.app/mcp",
   "repository": {
     "url": "https://github.com/zjianchun/zeroclip-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",

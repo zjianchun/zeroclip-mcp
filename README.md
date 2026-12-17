@@ -38,6 +38,35 @@ docker run --rm -i -e ZEROCLIP_API_KEY=zc_live_your_key ghcr.io/zjianchun/zerocl
 
 ## Client Configuration
 
+Set `ZEROCLIP_API_KEY` (generated at [https://zeroclip.app/mcp](https://zeroclip.app/mcp)) in your shell or client environment.
+
+### Codex
+
+```bash
+codex plugin marketplace add https://github.com/zjianchun/zeroclip-mcp.git --ref main
+codex plugin marketplace list
+codex plugin add zeroclip@zeroclip
+```
+
+### Claude Code
+
+```bash
+claude plugin marketplace add https://github.com/zjianchun/zeroclip-mcp.git#main
+claude plugin install zeroclip@zeroclip
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/zjianchun/zeroclip-mcp
+```
+
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/zjianchun/zeroclip-mcp/tree/main/antigravity
+```
+
 ### Claude Desktop
 
 Add this entry to `claude_desktop_config.json`:
@@ -115,12 +144,13 @@ Import [`examples/n8n-zeroclip-workflow.json`](./examples/n8n-zeroclip-workflow.
 
 | Tool | Cost | Description |
 | --- | --- | --- |
-| `generate_clips` | 1 credit / source min | Render 1 to 5 watermark-free vertical/square/landscape clips with auto-reframe, 12 caption styles, 6 hook banners, optional silence removal, and voice enhancement. Unused minutes are auto-refunded. |
+| `generate_clips` | 1 credit / source min | Render 1 to 8 watermark-free vertical/square/landscape clips with auto-reframe, 12 caption styles, 31-language caption translation, 6 hook banners, silence removal, voice enhancement, BGM, and **2-Min Smart Recap** (`smart_recap=true`, `recap_chapters=true`, paid accounts). Unused minutes are auto-refunded. |
 | `rerender_clip` | 0 credits (30/day) | Re-render an existing clip with updated start/end trim, edited transcript words, caption style, hook text, layout, or aspect ratio at zero extra credit cost. |
+| `export_project` | 0 credits (Paid, 30/day) | Export an editable **CapCut draft + Premiere Pro XML + SRT** `.zip` bundle for any clip within 72 hours. |
 | `get_job_status` | 0 credits | Poll a running job by ID for stage, progress percentage, rendered MP4 URLs, SRT URLs, and automatic partial-credit refund status. |
 | `list_jobs` | 0 credits | List your latest 20 rendering and highlight jobs with status and timestamps. |
 | `youtube_highlights` | 0 credits (20/day) | Extract viral highlight candidates, hooks, and timestamps from a public YouTube URL without rendering video. |
-| `check_credits` | 0 credits | Check your remaining paid credits, bonus credits, and billing rate (`1 credit = 1 source minute`). |
+| `check_credits` | 0 credits | Check your remaining paid credits, bonus credits, paid member status, and billing rate (`1 credit = 1 source minute`). |
 
 ## Credit Pricing
 

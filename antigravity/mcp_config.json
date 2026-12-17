@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zeroclip": {
+      "serverUrl": "https://zeroclip.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZEROCLIP_API_KEY}"
+      }
+    }
+  }
+}

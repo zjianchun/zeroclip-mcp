@@ -1,0 +1,34 @@
+{
+  "name": "zeroclip",
+  "owner": {
+    "name": "ZeroClip",
+    "url": "https://zeroclip.app"
+  },
+  "metadata": {
+    "description": "ZeroClip AI video clipper plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "zeroclip",
+      "source": "./",
+      "description": "Turn long YouTube, TikTok, Twitch, X, Kick, Vimeo, and Google Drive videos into watermark-free 9:16 Shorts, 2-Min Smart Recaps, 0-credit re-renders, and CapCut/Premiere XML projects.",
+      "category": "productivity",
+      "homepage": "https://zeroclip.app/mcp",
+      "author": {
+        "name": "ZeroClip",
+        "url": "https://zeroclip.app"
+      },
+      "license": "MIT",
+      "keywords": [
+        "zeroclip",
+        "video-clipper",
+        "youtube-shorts",
+        "smart-recap",
+        "captions",
+        "capcut",
+        "premiere-xml",
+        "mcp"
+      ]
+    }
+  ]
+}

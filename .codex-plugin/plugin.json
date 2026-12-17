@@ -1,0 +1,49 @@
+{
+  "name": "zeroclip",
+  "version": "1.1.0",
+  "description": "Turn long YouTube, TikTok, Twitch, X, Kick, Vimeo, and Google Drive videos into watermark-free 9:16/16:9 Shorts, 2-Min Smart Recaps, and CapCut/Premiere XML timelines from Codex.",
+  "author": {
+    "name": "ZeroClip",
+    "url": "https://zeroclip.app"
+  },
+  "homepage": "https://zeroclip.app/mcp",
+  "repository": "https://github.com/zjianchun/zeroclip-mcp.git",
+  "license": "MIT",
+  "keywords": [
+    "zeroclip",
+    "codex",
+    "mcp",
+    "video-clipper",
+    "youtube-shorts",
+    "smart-recap",
+    "captions",
+    "capcut",
+    "premiere-xml"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/zeroclip/SKILL.md"
+    }
+  },
+  "interface": {
+    "displayName": "ZeroClip",
+    "shortDescription": "Watermark-free AI video clipper & 2-Min Smart Recap",
+    "longDescription": "Clip long videos into watermark-free 1080p Shorts, Reels, TikToks, or cohesive 2-Min Smart Recaps directly from Codex. Includes word-level animated captions in 31 languages, 0-credit re-renders, and CapCut/Premiere XML export.",
+    "developerName": "ZeroClip",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://zeroclip.app",
+    "privacyPolicyURL": "https://zeroclip.app/privacy",
+    "termsOfServiceURL": "https://zeroclip.app/terms",
+    "defaultPrompt": [
+      "Turn this YouTube video into 3 watermark-free 9:16 Shorts with Hormozi captions",
+      "Create a 2-Min Smart Recap with chapter labels from this podcast URL",
+      "Export my latest clip as a CapCut draft and Premiere XML bundle"
+    ]
+  }
+}

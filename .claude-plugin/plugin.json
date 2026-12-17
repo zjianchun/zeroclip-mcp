@@ -1,0 +1,14 @@
+{
+  "name": "zeroclip",
+  "version": "1.1.0",
+  "description": "Watermark-free AI video clipping, 2-Min Smart Recap condensation, animated captions, 0-credit re-renders, and CapCut/Premiere XML export via ZeroClip MCP.",
+  "author": {
+    "name": "ZeroClip",
+    "url": "https://zeroclip.app"
+  },
+  "homepage": "https://zeroclip.app/mcp",
+  "repository": "https://github.com/zjianchun/zeroclip-mcp",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
